@@ -1,0 +1,8 @@
+Broker: broker.hivemq.com
+Port: 1883
+Topic: iot/test/temp
+
+Message:
+{
+  "humidity": 55
+}

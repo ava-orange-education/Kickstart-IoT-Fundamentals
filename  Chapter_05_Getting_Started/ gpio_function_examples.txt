@@ -1,0 +1,9 @@
+pinMode(pin, INPUT);
+pinMode(pin, OUTPUT);
+
+digitalWrite(pin, HIGH);
+digitalWrite(pin, LOW);
+
+int state = digitalRead(pin);
+
+int value = analogRead(A0);

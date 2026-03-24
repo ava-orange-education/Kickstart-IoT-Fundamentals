@@ -1,0 +1,9 @@
+
+POST https://webhook.site
+
+Content-Type: application/json
+
+{
+  "sensor_id": "101",
+  "temp": 28.7
+}

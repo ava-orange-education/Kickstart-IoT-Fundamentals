@@ -1,0 +1,8 @@
+Topic: home/room1/temp
+Payload: 24.5
+
+Topic: iot/classroom/temperature
+Payload: 24.5°C
+
+Topic: home/alarm
+Payload: enabled

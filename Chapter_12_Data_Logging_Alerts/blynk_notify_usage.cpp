@@ -1,0 +1,1 @@
+Blynk.notify("Alert: Gas/Motion Detected!");

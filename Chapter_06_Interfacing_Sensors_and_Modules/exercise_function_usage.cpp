@@ -1,0 +1,2 @@
+analogRead()
+digitalRead()

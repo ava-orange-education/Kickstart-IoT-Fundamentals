@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-01-26T11:40:00Z",
+  "level": "INFO",
+  "service": "authentication-api",
+  "message": "User login successful",
+  "user_id": "pavanbr593",
+  "session_id": "a1b2c3d4e5f6g7h8",
+  "data": {
+    "ip_address": "203.0.113.42",
+    "latency_ms": 55
+  }
+}
